@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TRUCK">
+  <g transform="translate(32 32) rotate(-6)">
+    <path d="M -16 -21 H 12 L 21 -12 V 16 A 5 5 0 0 1 16 21 H -16 A 5 5 0 0 1 -21 16 V -16 A 5 5 0 0 1 -16 -21 Z" fill="#F42C2F"/>
+    <path d="M -16 -21 H 12 L 21 -12 V 16 A 5 5 0 0 1 16 21 H -16 A 5 5 0 0 1 -21 16 V -16 A 5 5 0 0 1 -16 -21 Z" fill="none" stroke="#0B0A09" stroke-width="1.1" opacity=".18"/>
+    <g fill="none" stroke="#0B0A09" stroke-width="4.2" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10">
+    <path d="M -12 -11 H 5.5 M 5.5 -16.5 L 12.5 -11 L 5.5 -5.5 M 0 -11 V 12"/>
+    </g>
+  </g>
+</svg>

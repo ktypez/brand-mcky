@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="mcky.space stamp">
+  <defs><mask id="k"><rect width="64" height="64" fill="black"/>
+    <g transform="translate(32 32) rotate(-6)"><path d="M -16 -21 H 12 L 21 -12 V 16 A 5 5 0 0 1 16 21 H -16 A 5 5 0 0 1 -21 16 V -16 A 5 5 0 0 1 -16 -21 Z" fill="white"/><g fill="none" stroke="black" stroke-width="4.2" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10">
+    <path d="M -13 12 V -12 L 0 -2 L 13 -12 V 12"/>
+    </g>
+    <circle cx="0" cy="-8.0" r="2.3" fill="black"/></g>
+  </mask></defs>
+  <rect width="64" height="64" rx="14" fill="#0B0A09" mask="url(#k)"/>
+</svg>
